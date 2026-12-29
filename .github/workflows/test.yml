@@ -137,7 +137,7 @@ jobs:
     - name: Test in Ubuntu
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","sshfs","nfs","tar"],"s390x":["rsync","scp","sshfs","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'sshfs') }}
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -317,7 +317,7 @@ jobs:
     - name: Test in Ubuntu
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","sshfs","nfs","tar"],"s390x":["rsync","scp","sshfs","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'nfs') }}
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -560,7 +560,7 @@ jobs:
     - name: Test in Ubuntu
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","sshfs","nfs","tar"],"s390x":["rsync","scp","sshfs","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'scp') }}
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -693,7 +693,7 @@ jobs:
     - name: Test in Ubuntu
       if: ${{ contains('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","sshfs","nfs","tar"],"s390x":["rsync","scp","sshfs","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}', 'tar') }}
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         mem: 4096
         debug: true
@@ -760,7 +760,7 @@ jobs:
     - name: Test in Ubuntu
       if: ${{ contains('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","sshfs","nfs","tar"],"s390x":["rsync","scp","sshfs","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}', '9p') }}
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         mem: 4096
         debug: true
@@ -890,7 +890,7 @@ jobs:
     - name: Test in Ubuntu
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","sshfs","nfs","tar"],"s390x":["rsync","scp","sshfs","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'rsync') }}
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -999,7 +999,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in Ubuntu
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         debug: true
         debug-on-error: ${{ vars.DEBUG_ON_ERROR }}
@@ -1081,7 +1081,7 @@ jobs:
         echo "LOOKUP=$lookup" >>"$GITHUB_ENV"
     - name: Test in Ubuntu
       continue-on-error: true
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         debug: true
         dns-server: ${{ env.DNS_SERVER }}
@@ -1173,7 +1173,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in Ubuntu
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         arch: ${{ matrix.arch }}
         debug: true
@@ -1221,7 +1221,7 @@ jobs:
     - name: Test in Ubuntu
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","sshfs","nfs","tar"],"s390x":["rsync","scp","sshfs","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1344,7 +1344,7 @@ jobs:
     - name: Test in Ubuntu
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","sshfs","nfs","tar"],"s390x":["rsync","scp","sshfs","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         mem: 4096
         debug: true
@@ -1407,7 +1407,7 @@ jobs:
     - name: Test in Ubuntu
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","sshfs","nfs","tar"],"s390x":["rsync","scp","sshfs","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         mem: 4096
         debug: true
@@ -1488,7 +1488,7 @@ jobs:
     - name: Test in Ubuntu
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","sshfs","nfs","tar"],"s390x":["rsync","scp","sshfs","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         mem: 4096
         debug: true
@@ -1550,7 +1550,7 @@ jobs:
     - name: Test in Ubuntu
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":["rsync","scp","sshfs","nfs","tar"],"s390x":["rsync","scp","sshfs","nfs","tar"],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         mem: 4096
         debug: true
@@ -1625,7 +1625,7 @@ jobs:
     - name: Test in Ubuntu
       id: testerr
       continue-on-error: true
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         debug: true
         # A command that EXISTS and fails, rather than `false` or a made-up
@@ -1671,7 +1671,7 @@ jobs:
     - name: Test in Ubuntu
       id: testpass
       continue-on-error: true
-      uses: vmactions/ubuntu-vm@698221963f1438b2931b54c3a07fc8bb63cf5dbb
+      uses: vmactions/ubuntu-vm@304394820c12db2caab7509b850d08e5a440f2c1
       with:
         debug: true
         # No `true` and no double quotes: this body runs on every guest, and
